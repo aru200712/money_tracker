@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Financial Tracker local data
+/transactions.csv
+/goals.csv
+/budget.txt
+/export_*.csv
